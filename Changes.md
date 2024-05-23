@@ -1,0 +1,1 @@
+If you have [Calamity Mod](https://calamitymod.com/) enabled, it has 100% chance of dropping from [Devourer of Gods treasure bag](https://calamitymod.wiki.gg/wiki/The_Devourer_of_Gods), if you do not then you can use mod, but you can not obtain it (unless you use mod, like [Cheat Sheet](https://steamcommunity.com/sharedfiles/filedetails/?id=2563784437))
